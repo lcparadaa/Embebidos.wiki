@@ -1,1 +1,1 @@
-![](http://galeria.dibujos.net/familia/bebe-sorprendido-pintado-por--10088903.html)
+![](https://www.guiainfantil.com/uploads/bebes/bebe-boca-abajo-cama-p.jpg)
